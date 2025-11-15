@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe-web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="Project1.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h1>Desi<span>Flavors</span></h1>
+        </div>
+        <ul>
+            <li><a href="#Home">HOME</a></li>
+            <li><a href="#Menu">MENU</a></li>
+            <li><a href="#About">ABOUT</a></li>
+            <li><a href="#Reviews">REVIEWS</a></li>
+            <li><a href="#Contact">CONTACT</a></li>
+        </ul>
+        <div class="iconss">
+            <div class="search-container">
+                <div class="search-icon">
+                  <i class="fas fa-search" onclick="toggleSearchBar()"></i>
+                </div>
+                <input type="text" id="search-bar" class="search-bar" placeholder="Search..." onkeyup="searchWebsite()">
+              </div>
+              <div id="search-results"></div>
+              <script>
+            function toggleSearchBar() {
+              const searchBar = document.getElementById('search-bar');
+              searchBar.classList.toggle('visible');
+            }
+            function searchWebsite() {
+              const query = document.getElementById('search-bar').value.toLowerCase();
+              const searchResults = document.getElementById('search-results');
+              if (query.length > 0) {
+                searchResults.innerHTML = `Searching for "${query}"...`;
+              } else {
+                searchResults.innerHTML = '';
+              }
+            }
+              </script>
+        </div>
+        <div class="theme">
+            <i class="fa-solid fa-sun" id="light"></i>
+            <i class="fa-solid fa-moon" id="dark"></i>
+        </div>
+    </nav>
+<!-- ...............................End............................................. -->
+ <div class="main" id="Home">
+    <div class="mainText">
+        <br><br><br><br>
+        <h1><span>Eat better</span> Not less</h1> 
+        <br><br>
+        <h3>Indian<span> Foods</span></h3>
+        <br><br>
+        <p>In the heart of India, where spices bloom,
+            A journey begins in the kitchen’s room.
+            Saffron and cumin, turmeric so bright,
+            Curry and rice dance in delight. <br>
+            From the north, a rich butter chicken’s grace,
+            To the south, dosa with a crispy embrace.
+            In the east, sweets like rosogolla reign,
+            And the west brings dhokla, soft and plain.
+            <br>
+            Chole bhature, a northwestern treat,
+            Vibrant curries and samosas to eat.
+            Aromatic biryanis fill the air,
+            Every bite is beyond compare.Paan to end with a sweet delight,
+            Indian <br>cuisine is a feast for the night!</p>
+            <br><br>
+            <button><a href="#Menu">Get it!</a></button>
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </div>
+ </div>
+
+ <!-- .................................main-end............................................. -->
+<div class="fdCard" id="food">
+    <div class="head" id="Menu">
+        <h3>Our <span>Menu</span></h3>
+    </div>
+    <div class="cards">
+        <div class="crd">
+            <img src="/Images/f1.jpg" alt="" width="300px" height="300px">
+            <h3>Biryani</h3>
+            <p>Biryani is a flavorful and aromatic rice dish that originates from the Indian subcontinent and is popular worldwide.</p>
+            <button onclick="onePage()">Recipe</button>
+            <script>
+                function onePage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/Aaobt7X0-Rw";
+                }
+            </script>
+        </div>
+
+        <div class="crd">
+            <img src="/Images/f2.jpg" alt="" width="300px" height="300px">
+            <h3>Rogan Josh</h3>
+            <p>Rogan Josh is a rich, flavorful, and aromatic curry that originates from Kashmir, a region known for its deep culinary traditions.</p>
+            <!-- <button><a href="#Recipe2">Recipe</a></button> -->
+            <button onclick="twoPage()">Recipe</button>
+            <script>
+                function twoPage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/cXjTFJOpkDk";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f3.jpeg" alt="" width="300px" height="300px">
+            <h3>Gulab Jamun</h3>
+            <p>Small, deep-fried dough balls made from khoya (reduced milk) soaked in a sweet sugar syrup flavored with cardamom and rose water.</p>
+            <!-- <button><a href="#Recipe3">Recipe</a></button> -->
+            <button onclick="threePage()">Recipe</button>
+            <script>
+                function threePage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/dGGY3aIken4";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f4.jpg" alt="" width="300px" height="300px">
+            <h3>Ras Malai</h3>
+            <p>A creamy, rich dessert made from rasgullas soaked in sweetened milk flavored with cardamom and saffron, often garnished with pistachios.</p>
+            <!-- <button><a href="#Recipe4">Recipe</a></button> -->
+            <button onclick="fourPage()">Recipe</button>
+            <script>
+                function fourPage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/P05K7xcgkIA";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f5.jpg" alt="" width="300px" height="300px">
+            <h3>Tamarind Rice</h3>
+            <p>A famous dish from Tamil Nadu, made with rice and tamarind pulp, along with a blend of spices, peanuts, and sometimes jaggery. It's tangy, savory, flavorful.</p>
+            <!-- <button><a href="#Recipe5">Recipe</a></button> -->
+            <button onclick="fivePage()">Recipe</button>
+            <script>
+                function fivePage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/NLbs9PHJvtQ";
+                }
+            </script>
+       </div>
+        <div class="crd">
+            <img src="/Images/f6.jpg" alt="" width="300px" height="300px">
+            <h3>Tahiri</h3>
+            <p>A vegetarian biryani from Uttar Pradesh, made with basmati rice and aromatic spices. It's a simple yet flavorful dish often eaten with raita.</p>
+            <!-- <button><a href="#Recipe6">Recipe</a></button> -->
+            <button onclick="sixPage()">Recipe</button>
+            <script>
+                function sixPage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/ScdAj_HlqG8";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f7.jpg" alt="" width="300px" height="300px">
+            <h3>Paneer Butter Masala</h3>
+            <p>A vegetarian version of butter chicken, this curry features cubes of paneer (Indian cottage cheese) cooked in a creamy tomato-based gravy.</p>
+            <!-- <button><a href="#Recipe7">Recipe</a></button> -->
+            <button onclick="sevenPage()">Recipe</button>
+            <script>
+                function sevenPage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/U1LVDFwi8qI";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f8.jpg" alt="" width="300px" height="300px">
+            <h3>Butter Chicken</h3>
+            <p>Butter Chicken (also known as Murgh Makhani) is one of the most iconic and beloved dishes of Indian cuisine.</p>
+            <!-- <button><a href="#Recipe8">Recipe</a></button> -->
+            <button onclick="eightPage()">Recipe</button>
+            <script>
+                function eightPage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/D_fYk8mBaF4";
+                }
+            </script>
+        </div>
+        <div class="crd">
+            <img src="/Images/f9.jpg" alt="" width="300px" height="300px">
+            <h3>Chole Bhature </h3>
+            <p>This dish is a perfect combination of spicy chickpea curry (chole) and deep-fried bread (bhature), and it's loved for its bold flavors and satisfying nature.</p>
+            <!-- <button><a href="#Recipe9">Recipe</a></button> -->
+            <button onclick="ninePage()">Recipe</button>
+            <script>
+                function ninePage(pageUrl) {
+                    window.location.href ="https://www.youtube.com/embed/wKHdBZuDpOk";
+                }
+            </script>
+        </div>
+    </div>
+</div>
+    <!-- ........................................food-end...................................................... -->    
+
+<!-- Slider -->
+<div class="slider-container" id="Reviews">
+    <div class="head">
+        <h3>Customer <span>Reviews</span></h3>
+    </div>
+    <div class="slider">
+      <div class="slide">
+        <img src="/Images/m1.jpg" alt="">
+        <p>"Indian food is a vibrant mix of spices that dance on your palate. Each dish tells a story of tradition and bold flavors." </p>
+      </div>
+      <div class="slide">
+        <img src="/Images/m2.jpg" alt="">
+        <p>"The rich, creamy curries of India are unmatched in flavor. The perfect blend of spices makes every bite an experience." </p>
+      </div>
+      <div class="slide">
+        <img src="/Images/m3.jpg" alt="">
+        <p>"From street food to home-cooked meals, Indian cuisine offers an explosion of taste. It’s spicy, hearty, and incredibly satisfying." </p>
+      </div>
+      <div class="slide">
+        <img src="/Images/m4.jpg" alt="">
+        <p>"Indian food is full of depth, with its aromatic spices and hearty flavors. Whether vegetarian or meat-based, it never disappoints!" </p>
+      </div>
+      <div class="slide">
+        <img src="/Images/m5.jpg" alt="">
+        <p>"Aromatic, flavorful, and spicy, Indian dishes never fail to excite the senses. It’s comfort food with a perfect balance of heat and richness." </p>
+      </div>
+      <div class="slide">
+        <img src="/Images/m6.jpg" alt="">
+        <p>"Indian food combines the right amount of spice with a variety of textures. It’s a feast for the senses, offering something for every palate!" </p>
+      </div>
+    </div>
+    <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="next" onclick="moveSlide(1)">&#10095;</button>
+  </div>
+  <script>
+    let currentSlideIndex = 0;
+const slides = document.querySelectorAll('.slide');
+const totalSlides = slides.length;
+
+function moveSlide(step) {
+  currentSlideIndex += step;
+  if (currentSlideIndex >= totalSlides) {
+    currentSlideIndex = 0;
+  }
+  if (currentSlideIndex < 0) {
+    currentSlideIndex = totalSlides - 1;
+  }
+  const slider = document.querySelector('.slider');
+  slider.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
+}
+setInterval(() => {
+  moveSlide(1);
+}, 3000);
+  </script>
+     <!-- .......................................slider-end...........................................  -->
+     <div class="footer" id="About">
+        <div class="text">
+            <div class="head">
+            <h3>About <span>Us</span></h3></div>
+            <p>Welcome to the ultimate destination for authentic Indian recipes! Here,we celebrate the diverse and vibrant flavors of India’s culinary traditions.Whether you're a seasoned chef or just starting your cooking journey, our easy-to-follow recipes will help you bring the rich, aromatic flavors of India to your kitchen. 
+                Indian cuisine is vast and varied,offering endless possibilities for creating delicious and exciting dishes. From hearty curries to flavorful rice dishes, from crispy snacks to sweet treats, there's something for everyone. Whether you're new to Indian food or an experienced home cook,these recipes will help you explore the depths of India’s culinary traditions in your own kitchen. 
+                India's food culture is incredibly diverse and rich, offering a vast array of recipes that vary from region to region. The flavors, techniques, and ingredients in Indian cuisine are influenced by geography, climate, culture, and history,resulting in a cuisine that is both vast and deeply varied. Below, I’ve provided more information on the different types of Indian recipes, categorized by type, region, and special ingredients.</p>
+            <br><br><br><br><br>
+        </div>
+        <div class="text">
+            <h3>Healthy</h3>
+            <p>Good Healthy</p>
+            <p>Fitness</p>
+            <p>Nutritions</p>
+            <p>Work beasts</p>
+        </div>
+        <div class="text">
+            <h3>Foods</h3>
+            <p>Quality</p>
+            <p>Best recipes</p>
+            <p>Tasty</p>
+            <p>Rich and healthy</p>
+        </div>
+        <div class="text">
+            <h3>Simple ingredients</h3>
+            <p>Easy </p>
+            <p>Timeliness</p>
+            <p>Varieties</p>
+            <p>Flavors</p>
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        </div>
+     </div>
+   <!-- ..........................................footer-enf............................................   -->
+
+     <section class="contact" id="Contact">
+        <div class="contact-text">
+            <h2>Contact Us</h2>
+            <br><br>
+            <h4>Let's contact us on</h4>
+            <br>
+            <div class="contact-list">
+                <li><a href="#">indianrecipes48@gmail.com</a></li>
+                <br>
+                <li><a href="#">+91 89xxxxxx20</a></li>
+            </div>
+            <div class="icons">              
+                <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-geeksforgeeks"></ion-icon></a>
+                <br><br><br><br><br>
+            </div>
+        </div> 
+        <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    </section>
+    <!-- ...............................contact-end................................................  -->
+     <script>
+document.addEventListener("DOMContentLoaded", () => {
+  fetch('http://127.0.0.1:5000/api/recipes')
+    .then(res => res.json())
+    .then(data => {
+      const container = document.querySelector('.cards');
+      container.innerHTML = ''; // Clear static cards
+
+      data.forEach(recipe => {
+        const card = document.createElement('div');
+        card.className = 'crd';
+        card.innerHTML = `
+          <img src="${recipe.image_url}" alt="${recipe.title}" width="300" height="300">
+          <h3>${recipe.title}</h3>
+          <p>${recipe.description}</p>
+          <button onclick="window.location.href='${recipe.youtube_url}'">Recipe</button>
+        `;
+        container.appendChild(card);
+      });
+    });
+});
+</script>
+
+</body>
+</html>

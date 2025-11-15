@@ -1,0 +1,388 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+.body{
+    font-family:"Roboto", serif ;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    width: 98%;
+    position: fixed;
+    top: 0%;
+    background-color: rgb(63, 62,62);
+    z-index: 999;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin-inline-end:40px;
+}
+ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition:all ease 0.5s;
+}
+ul li a:hover{
+    color: orange;
+    border-bottom: 2 px solid orange;
+}
+.iconss{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.iconss i{
+    margin-inline: 18px;
+    font-size: 20px;
+    background-color: white;
+    padding: 8px;
+    border-radius: 4px;
+}
+.logo h1{
+    font-size: 30px;
+    color: white;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    background: url(/Images/RecipeHome.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 44px;
+    padding-top: 100px;
+    margin-top: 80px;
+}
+.mainText{
+    margin-top: 73px;
+    /* text-decoration: none; */
+}
+.mainText h1{
+    font-size: 50px;
+}
+.mainText h3{
+    font-size: 30px;
+    margin-top: 12px;
+}
+.mainText p{
+    margin-top: 22px;
+}
+.mainText button{
+    font-size: 20px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid rgb(8,212,8);
+    color: white;
+    background-color: transparent;
+    margin-top: 22px;
+    transition: all ease 0.5s;
+    text-decoration: none; 
+}
+.mainText button:hover{
+    background-color: rgb(4, 152, 4);
+    cursor: pointer;
+    /* color: white; */
+}
+.mainText button a{
+    /* text-decoration: none; */
+    color: white;
+}
+.main h1 span{
+    color: rgb(7,231,7);
+}
+/* .............................main-end....................... */
+.logo span,
+.main span,
+.head span{
+    color: orangered;
+}
+.cards{
+    display:grid; 
+    justify-content: center; 
+    width: 80%;
+    grid-template-columns:repeat(auto-fit , minmax(300px,1fr));
+    margin: auto; 
+}
+.cards .crd{
+    margin-inline: 10px;
+    background-color: #fff;
+    /* margin-top: 42px; */
+    width: 320px;
+    height: 380px;
+    margin: 40px;
+    /* margin-bottom: 20px; */
+}
+.crd:hover{
+    background-color: rgb(179, 179, 179);
+    cursor: pointer;
+}
+.crd h3{
+    margin-top: 10px;
+    margin-left: 11px;
+}
+.crd p{
+    padding: 10px;
+}
+.crd button{
+    width: 99px;
+    height: 30px;
+    background-color: orange;
+    color: white;
+    font-size: 18px;
+    border: none;
+    margin-top: 11px;
+    margin-left: 11px;
+    text-decoration: none;
+}
+.crd button:hover{
+    background-color: transparent;
+    border: 2px solid orange;
+    color: black;
+    cursor: pointer;
+}
+.cards .crd img{
+    width: 100%;
+    height: 200px;
+}
+.head{
+    text-align: center;
+    padding:90px;
+    font-size: 30px;
+    /* margin-left:100px; */
+}
+/* ..........................................menu-end...................................... */
+  
+  .search-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-icon {
+    font-size: 24px;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  .search-bar {
+    display: none;
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  }
+  .search-bar.visible {
+    display: block;
+  }
+/* ........................search-end.............................................................. */
+
+.slider-container {
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    overflow: hidden;
+    /* background-color: aqua; */
+    margin-left: 250px;
+  }
+  .slider {
+    display:flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  .slide {
+    min-width: 100%;
+    box-sizing: border-box; 
+    /* position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 3px;
+    transition: all 1s ease;
+    text-align: center;
+    background-color: #fff; */
+    /* background-color: #ff7200; */ 
+  }
+  .slide img {
+    border-radius: 50%;
+    width: 25%;
+    height: 60%;
+    margin-top: 11px;
+    /* background-color: #ff7200; */
+    display:center;
+  }
+  .prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    padding: 16px;
+    cursor: pointer;
+    z-index: 100;
+  }
+  .prev {
+    left: 0;
+  }
+  .next {
+    right: 0;
+  }
+  .prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+/* .................................................slider-end................................. */
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #ffff;
+    padding: 55px;
+    margin-top: 85px;
+}
+.text p{
+    margin-top: 11px;
+
+}
+.end{
+    border-top: 2px solid black;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+}
+.contact{
+    background-color: black;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	align-items: center;
+	gap: 3rem;
+    /* margin-top: 200px; */
+}
+.contact-text h4{
+	margin: 15px 0;
+	color:white;
+	font-size: 30px;
+	font-weight: 600;
+    margin-left: 200px;
+}
+.contact-text h2{
+    /* background-color: aqua; */
+    width: 300px;
+	font-size:50px;
+    color: white;
+    margin-left: 400px;
+}
+.contact-text p{
+	color: var(--second-color);
+	font-size: var(--p-font);
+	line-height: 30px;
+	margin-bottom: 2rem;
+} 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth; 
+}
+.contact-list{
+	margin-bottom: 3rem;
+}
+.contact-list li{
+	margin-bottom: 10px;
+	display: block;
+}
+.contact-list li a{
+	display: block;
+	color:white;
+	font-size: var(--p-font);
+	font-weight: 600;
+	transition: all .40s ease;
+    margin-left: 200px;
+    box-decoration-break: none;
+}
+.contact-list li a:hover{
+	transform: scale(1.01) translateY(-5px);
+	color:orangered;
+}
+.contact-list li a butn{
+    margin-left: 200px;
+}
+.contact-icons i{
+	height: 40px;
+	width: 40px;
+	/* background:gray; */
+	border-radius: 0.5rem;
+	color:#eb4a4a;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 18px;
+	margin-right: 20px; 
+    padding-right: 10px;
+	transition: all .40s ease;
+}
+.contact-icons i:hover{
+	transform: scale(1.01) translateY(-5px);
+	color:#eb4a4a;
+	background: var(--main-color);
+}
+.icons{
+    text-decoration: none;
+    color: white;
+    margin-left: 180px;
+}
+.icons ion-icon{
+    color: white;
+    font-size: 30px;
+    padding-left: 15px;
+    padding-top: 5px;
+    transition: .3s ease;
+    margin-left: 10px;
+}
+.icons ion-icon:hover{
+    color:#ff7200;
+}
+/* ......................................contact-end............................................. */
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: #f1f1f1;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #555;
+    border-radius: 5px;
+}
+.theme{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.theme i{
+    font-size: 20px;
+    margin-left: 10px;
+}
+.theme i.active{
+    color: orangered;
+}
+body.light{
+    background-color: #fff;
+    color: black;
+}
+body.dark{
+    background-color:#333 ;
+    color: black;
+}
